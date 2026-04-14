@@ -1,0 +1,227 @@
+{
+  "sessions": [
+    {
+      "repo": "familiar-language",
+      "filepath": "/Users/mathieuacher/SANDBOX/familiar-language/history.txt",
+      "total_lines": 986,
+      "tool_calls": {
+        "Bash": 62,
+        "Search": 5,
+        "maven_builds": 3,
+        "Web Search": 1,
+        "Read": 16,
+        "Update": 13,
+        "Write": 1,
+        "git_commands": 14
+      },
+      "user_prompts": [
+        {
+          "line": 196,
+          "text": "commit the changes",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 240,
+          "text": "now I'd like to execute all test suites (using mvn)",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 360,
+          "text": "commit the aarch64 fix (and document how to run test suites)",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 444,
+          "text": "can you Investigate and fix the SAT4J version mismatch?",
+          "repo": "familiar-language"
+        }
+      ],
+      "num_user_prompts": 4,
+      "num_errors_detected": 35,
+      "num_successes_detected": 7,
+      "successes_sample": [
+        {
+          "line": 114,
+          "text": "\u23fa The standalone JAR built successfully. Now let's run it:",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 234,
+          "text": "\u23fa Committed successfully:",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 340,
+          "text": "- Tests run: 958",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 833,
+          "text": "[INFO] parent 1.0.10 ...................................... SUCCESS [",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 910,
+          "text": "[INFO] parent 1.0.10 ...................................... SUCCESS [",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 918,
+          "text": "\u23bf Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.387 s",
+          "repo": "familiar-language"
+        },
+        {
+          "line": 920,
+          "text": "Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s",
+          "repo": "familiar-language"
+        }
+      ]
+    },
+    {
+      "repo": "webfml",
+      "filepath": "/Users/mathieuacher/SANDBOX/webfml/history.txt",
+      "total_lines": 1592,
+      "tool_calls": {
+        "Read": 10,
+        "Update": 41,
+        "Bash": 33,
+        "npm_commands": 9,
+        "git_commands": 13,
+        "Write": 7,
+        "Search": 4
+      },
+      "user_prompts": [
+        {
+          "line": 46,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 63,
+          "text": "try it out; works nicely! please commit and push",
+          "repo": "webfml"
+        },
+        {
+          "line": 120,
+          "text": "create a new hello world project, but this time for a visual thing like",
+          "repo": "webfml"
+        },
+        {
+          "line": 415,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 430,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 465,
+          "text": "great! the Robot Avatar project is not appearing (but I could upload it",
+          "repo": "webfml"
+        },
+        {
+          "line": 698,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 944,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 964,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 1026,
+          "text": "client:495 [vite] connecting...",
+          "repo": "webfml"
+        },
+        {
+          "line": 1187,
+          "text": "please restart the server, since robot-avatar is not up to date",
+          "repo": "webfml"
+        },
+        {
+          "line": 1291,
+          "text": "fantastic! last thing: the ability to remove a configuration attached to",
+          "repo": "webfml"
+        },
+        {
+          "line": 1351,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 1363,
+          "text": "when clicking on Live it should take the current attached configuration",
+          "repo": "webfml"
+        },
+        {
+          "line": 1514,
+          "text": "tsc && vite build",
+          "repo": "webfml"
+        },
+        {
+          "line": 1529,
+          "text": "open .",
+          "repo": "webfml"
+        },
+        {
+          "line": 1532,
+          "text": "commit and push",
+          "repo": "webfml"
+        },
+        {
+          "line": 1572,
+          "text": "can you merge the branch into the main?",
+          "repo": "webfml"
+        }
+      ],
+      "num_user_prompts": 18,
+      "num_errors_detected": 19,
+      "num_successes_detected": 4,
+      "successes_sample": [
+        {
+          "line": 23,
+          "text": "\u23fa I'll continue fixing the project refresh issue. I need to add the onProjectAdded callback after successful register in ProjectPanel. Let me read the current state of the file first.",
+          "repo": "webfml"
+        },
+        {
+          "line": 49,
+          "text": "\u23fa The frontend built successfully. The fix is now complete. Here's what was implemented:",
+          "repo": "webfml"
+        },
+        {
+          "line": 996,
+          "text": "\u23fa The build is successful. Here's a summary of what was implemented:",
+          "repo": "webfml"
+        },
+        {
+          "line": 1224,
+          "text": "\"success\": true",
+          "repo": "webfml"
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_lines": 2578,
+    "total_user_prompts": 22,
+    "tool_usage": {
+      "Bash": 95,
+      "Search": 9,
+      "maven_builds": 3,
+      "Web Search": 1,
+      "Read": 26,
+      "Update": 54,
+      "Write": 8,
+      "git_commands": 27,
+      "npm_commands": 9
+    }
+  }
+}

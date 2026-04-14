@@ -1,0 +1,65 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,shapes.misc,calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\footnotesize,
+    repo/.style={draw, rounded corners=2pt, thick, minimum width=4.2cm, minimum height=0.85cm, align=center, inner sep=2pt},
+    dep/.style={draw, rounded corners=1pt, fill=orange!25, minimum width=1.4cm, minimum height=0.4cm, font=\scriptsize, inner sep=1pt},
+    new/.style={fill=green!30!white},
+    legacy/.style={fill=red!25!white},
+    modern/.style={fill=blue!20!white},
+    aligned/.style={fill=blue!10!white},
+    arr/.style={-Stealth, thick, gray!70!black},
+    deparr/.style={-Stealth, gray!50, thin, dashed},
+    section/.style={font=\bfseries\small},
+]
+
+% =========== BEFORE column ===========
+\node[section] (beforehdr) at (0,0) {Before (2024)};
+
+\node[repo, legacy, below=2mm of beforehdr] (web1) {\textbf{webfml} \textit{(defunct)}\\Play 2.x + AngularJS 1.x};
+\node[repo, fill=orange!25, below=12mm of web1] (core1) {\textbf{familiar-language}\\Java 6/7, Tycho 0.23, Eclipse Mars\\OSGi plugins, 26 modules};
+\node[repo, fill=orange!25, left=4mm of core1, yshift=10mm] (ks1) {\textbf{KSynthesis} (Scala)\\imports \texttt{fr.familiar.gui}};
+
+% Dependencies of familiar-language (BEFORE) - tight grid below
+\node[dep, below=3mm of core1.south, xshift=-13mm] (d1) {TVL};
+\node[dep, right=1mm of d1] (d2) {S2T2/Lero};
+\node[dep, right=1mm of d2] (d3) {Pacogen};
+\node[dep, below=1mm of d1] (d4) {GUI/Prefuse};
+\node[dep, right=1mm of d4] (d5) {SAT4J 2.0};
+\node[dep, right=1mm of d5] (d6) {FeatureIDE 2.7.5};
+\node[dep, below=1mm of d4, minimum width=4.4cm] (d7) {+ 23 more bundled JARs};
+
+% Dependency container for "before"
+\begin{scope}[on background layer]
+\node[draw=orange!50, dashed, fit=(d1)(d2)(d3)(d4)(d5)(d6)(d7), inner sep=2mm, rounded corners] (depbox1) {};
+\end{scope}
+\draw[deparr] (core1.south) -- (depbox1.north);
+
+% Dependency arrows between repos (BEFORE) - dashed = broken
+\draw[arr, dashed] (web1.south) -- (core1.north);
+\draw[arr, dashed] (ks1.east) -- (core1.west);
+
+% =========== Center "agent" arrow ===========
+\node[font=\bfseries\small, text=blue!60!black, align=center] (agent) at (6.5, -4) {human +\\coding agent};
+\draw[-Stealth, ultra thick, blue!60!black] ($(agent.west)+(-0.6,0)$) -- ($(agent.east)+(0.6,0)$);
+
+% =========== AFTER column ===========
+\node[section] at (13,0) (afterhdr) {After (Jan 2026)};
+
+\node[repo, new, below=2mm of afterhdr] (web2) {\textbf{webfml}\\Spring Boot 3 + React 18\\REST + new variability services};
+\node[repo, modern, below=12mm of web2] (core2) {\textbf{familiar-language}\\Java 11, Tycho 4.0, Eclipse 2023-03\\standalone JAR, 12 modules};
+\node[repo, aligned, left=4mm of core2, yshift=10mm] (ks2) {\textbf{KSynthesis} (Scala)\\aligned with debloated API};
+
+% Single dependency block (AFTER) - matches position of dep grid in before
+\node[dep, fill=blue!10!white, below=3mm of core2, minimum width=4.6cm, minimum height=0.85cm, align=center] (deps2) {SAT4J 2.3.5 via FeatureIDE 2.7.5\\(unchanged, 16 JARs, consistent versions)};
+\draw[deparr] (core2.south) -- (deps2.north);
+
+% Dependency arrows (AFTER) - solid = working
+\draw[arr] (web2.south) -- (core2.north);
+\draw[arr] (ks2.east) -- (core2.west);
+
+\end{tikzpicture}
+\end{document}

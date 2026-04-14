@@ -1,0 +1,355 @@
+{
+  "generated": "2026-04-01T17:23:23.068146",
+  "commits": [
+    {
+      "repo": "familiar-language",
+      "sha": "c9eca5d3",
+      "date": "2026-01-07 22:43:12 +0100",
+      "subject": "Fix mvn clean install by preserving xtend-gen files",
+      "files_changed": 3,
+      "insertions": 5,
+      "deletions": 63,
+      "category": "bugfix"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "27e5c244",
+      "date": "2026-01-07 21:35:34 +0100",
+      "subject": "Remove Eclipse UI dependencies, make FAMILIAR standalone-only",
+      "files_changed": 64,
+      "insertions": 121,
+      "deletions": 5140,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "a88dd59e",
+      "date": "2026-01-07 18:09:42 +0100",
+      "subject": "Major cleanup: remove obsolete files from FAMILIAR folder",
+      "files_changed": 2383,
+      "insertions": 0,
+      "deletions": 518883,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "49b8c87a",
+      "date": "2026-01-07 17:54:21 +0100",
+      "subject": "Remove IDE config and obsolete project directories",
+      "files_changed": 15,
+      "insertions": 0,
+      "deletions": 769,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "8adc7791",
+      "date": "2026-01-07 17:18:17 +0100",
+      "subject": "Remove orphan Xtext test and IntelliJ IDEA projects",
+      "files_changed": 87,
+      "insertions": 0,
+      "deletions": 61506,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "230082a7",
+      "date": "2026-01-07 17:10:56 +0100",
+      "subject": "Remove unused JAR dependencies from FAMILIAR/lib",
+      "files_changed": 6,
+      "insertions": 1,
+      "deletions": 9,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "9a4c150d",
+      "date": "2026-01-07 15:42:39 +0100",
+      "subject": "Remove FML3rdPartiesMisc module and standalone GUI",
+      "files_changed": 1099,
+      "insertions": 73,
+      "deletions": 113862,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "36153b3f",
+      "date": "2026-01-07 15:21:34 +0100",
+      "subject": "Remove Pacogen pairwise testing support",
+      "files_changed": 28,
+      "insertions": 0,
+      "deletions": 2999,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "a4b3132f",
+      "date": "2026-01-07 14:50:26 +0100",
+      "subject": "Remove fmlero and S2T2toFML modules",
+      "files_changed": 191,
+      "insertions": 986,
+      "deletions": 123150,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "e585f403",
+      "date": "2026-01-07 14:30:15 +0100",
+      "subject": "Remove TVL (Text-based Variability Language) support",
+      "files_changed": 33,
+      "insertions": 6,
+      "deletions": 2245,
+      "category": "debloating"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "65529599",
+      "date": "2026-01-07 13:49:27 +0100",
+      "subject": "Add test suite execution results",
+      "files_changed": 216,
+      "insertions": 35599,
+      "deletions": 0,
+      "category": "feature"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "520a527a",
+      "date": "2026-01-06 22:15:17 +0100",
+      "subject": "Fix SAT4J version mismatch causing IncompatibleClassChangeError",
+      "files_changed": 6,
+      "insertions": 12,
+      "deletions": 7,
+      "category": "bugfix"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "7264c29b",
+      "date": "2026-01-06 22:01:03 +0100",
+      "subject": "Add macOS aarch64 (Apple Silicon) target platform support",
+      "files_changed": 2,
+      "insertions": 25,
+      "deletions": 4,
+      "category": "feature"
+    },
+    {
+      "repo": "familiar-language",
+      "sha": "e397412e",
+      "date": "2026-01-06 21:54:50 +0100",
+      "subject": "Migrate FAMILIAR to Java 11 with Tycho 4.0.4 and Xtext 2.30.0",
+      "files_changed": 55,
+      "insertions": 186,
+      "deletions": 300,
+      "category": "migration"
+    },
+    {
+      "repo": "webfml",
+      "sha": "e0d935d6",
+      "date": "2026-01-10 01:03:05 +0100",
+      "subject": "feat: Add live configurator with real-time SVG preview",
+      "files_changed": 7,
+      "insertions": 1203,
+      "deletions": 10,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "f500b502",
+      "date": "2026-01-10 00:15:50 +0100",
+      "subject": "feat: Add project derivation with template engine and tabbed editor",
+      "files_changed": 24,
+      "insertions": 5508,
+      "deletions": 17,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "f1755af2",
+      "date": "2026-01-09 21:07:46 +0100",
+      "subject": "test: Add tests for configs enumeration, analysis, and formatting",
+      "files_changed": 2,
+      "insertions": 426,
+      "deletions": 0,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "33544959",
+      "date": "2026-01-09 20:41:06 +0100",
+      "subject": "feat: Add configs table view with comma-formatted output",
+      "files_changed": 10,
+      "insertions": 515,
+      "deletions": 7,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "a8b76c6e",
+      "date": "2026-01-09 18:49:54 +0100",
+      "subject": "feat: Add feature model analysis with dead features and false optionals detection",
+      "files_changed": 5,
+      "insertions": 294,
+      "deletions": 12,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "b24b32f7",
+      "date": "2026-01-08 22:24:36 +0100",
+      "subject": "feat: Add feature model configuration with SAT-based propagation",
+      "files_changed": 10,
+      "insertions": 1765,
+      "deletions": 15,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "2be45f4c",
+      "date": "2026-01-08 19:43:33 +0100",
+      "subject": "fix: Add thread-safety to FAMILIAR interpreter operations",
+      "files_changed": 2,
+      "insertions": 38,
+      "deletions": 16,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "617e0fff",
+      "date": "2026-01-08 11:33:21 +0100",
+      "subject": "fix: Improve BDD library stability with sync lock and more retries",
+      "files_changed": 1,
+      "insertions": 10,
+      "deletions": 5,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "52a7777b",
+      "date": "2026-01-08 11:22:48 +0100",
+      "subject": "fix: Add retry logic for flaky BDD library in KSynthesis",
+      "files_changed": 1,
+      "insertions": 28,
+      "deletions": 10,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "348eb151",
+      "date": "2026-01-08 11:12:46 +0100",
+      "subject": "fix: Improve error handling for KSynthesis",
+      "files_changed": 2,
+      "insertions": 20,
+      "deletions": 2,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "b6407b27",
+      "date": "2026-01-08 10:47:51 +0100",
+      "subject": "feat: Display cross-tree constraints in feature model visualization",
+      "files_changed": 5,
+      "insertions": 103,
+      "deletions": 0,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "693cbc12",
+      "date": "2026-01-08 10:32:28 +0100",
+      "subject": "feat: Add feature model tree visualization with group support",
+      "files_changed": 9,
+      "insertions": 991,
+      "deletions": 17,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "790feed1",
+      "date": "2026-01-08 00:31:52 +0100",
+      "subject": "docs: Update README.md for Spring Boot + React migration",
+      "files_changed": 2,
+      "insertions": 147,
+      "deletions": 132,
+      "category": "documentation"
+    },
+    {
+      "repo": "webfml",
+      "sha": "e537e070",
+      "date": "2026-01-08 00:25:36 +0100",
+      "subject": "feat: Add interactive KSynthesis and Variables Panel with Java 21 compatibility fixes",
+      "files_changed": 19,
+      "insertions": 1923,
+      "deletions": 55,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "e7c0219b",
+      "date": "2026-01-07 21:17:19 +0100",
+      "subject": "Merge pull request #28 from FAMILIAR-project/claude/modernize-tech-stack-nOxY7",
+      "files_changed": 36,
+      "insertions": 7455,
+      "deletions": 11,
+      "category": "migration"
+    },
+    {
+      "repo": "webfml",
+      "sha": "59f328d2",
+      "date": "2026-01-07 20:07:47 +0000",
+      "subject": "chore: Add package-lock.json for reproducible builds",
+      "files_changed": 1,
+      "insertions": 4640,
+      "deletions": 0,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "9c7dd06b",
+      "date": "2026-01-07 20:06:46 +0000",
+      "subject": "fix: Resolve TypeScript compilation errors",
+      "files_changed": 2,
+      "insertions": 10,
+      "deletions": 7,
+      "category": "bugfix"
+    },
+    {
+      "repo": "webfml",
+      "sha": "7dfe0f91",
+      "date": "2026-01-07 19:49:33 +0000",
+      "subject": "docs: Add comprehensive build verification report",
+      "files_changed": 1,
+      "insertions": 404,
+      "deletions": 0,
+      "category": "feature"
+    },
+    {
+      "repo": "webfml",
+      "sha": "1efcaec7",
+      "date": "2026-01-07 19:44:03 +0000",
+      "subject": "feat: Modernize WebFML with Spring Boot 3.x and React 18",
+      "files_changed": 34,
+      "insertions": 2408,
+      "deletions": 11,
+      "category": "migration"
+    },
+    {
+      "repo": "FOReverSE-KSynthesis",
+      "sha": "9693bc98",
+      "date": "2026-01-07 23:10:07 +0100",
+      "subject": "Remove dependencies on removed FAMILIAR GUI packages",
+      "files_changed": 8,
+      "insertions": 172,
+      "deletions": 186,
+      "category": "debloating"
+    }
+  ],
+  "summary": {
+    "total_commits": 34,
+    "total_insertions": 65074,
+    "total_deletions": 829450,
+    "repos": [
+      "familiar-language",
+      "webfml",
+      "FOReverSE-KSynthesis"
+    ]
+  }
+}
